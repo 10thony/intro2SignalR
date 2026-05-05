@@ -1,0 +1,7 @@
+﻿Model: EquipmentLog
+Timestamp (UTC): 2026-05-04T01:03:31.6020035Z
+
+Initial generation (no previous fingerprint in file).
+
+--- New schema fingerprint ---
+EQUIPMENT_ID:RAW(16):N:N;LOGGED_AT:TIMESTAMP(6) WITH TIME ZONE:N:N;LOGGED_BY:RAW(16):Y:N;LOG_ID:NUMBER(*,*):N:I;LOG_NOTE:VARCHAR2(4000):Y:N;LOG_TYPE_ID:NUMBER(*,*):Y:N

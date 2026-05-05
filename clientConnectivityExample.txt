@@ -1,0 +1,34 @@
+.NET SignalR Client Connectivity Example
+=======================================
+
+SignalR is separate from HTTP controller requests.
+Calling /api/Items does NOT subscribe the client to hub updates.
+
+To receive live updates, a .NET client must:
+1) Create a HubConnection to /hubs/notifications
+2) Register handlers for server-to-client methods
+3) StartAsync() the connection
+4) Invoke JoinRoleGroup with a valid role (admin, viewer, operator)
+
+Example:
+
+using Microsoft.AspNetCore.SignalR.Client;
+
+var connection = new HubConnectionBuilder()
+    .WithUrl("https://localhost:7019/hubs/notifications")
+    .WithAutomaticReconnect()
+    .Build();
+
+connection.On<string>("ReceiveMessage", message =>
+{
+    Console.WriteLine($"Message: {message}");
+});
+
+connection.On<string, string>("ItemChanged", (action, itemId) =>
+{
+    Console.WriteLine($"Item {action}: {itemId}");
+});
+
+await connection.StartAsync();
+await connection.InvokeAsync("JoinRoleGroup", "operator");
+

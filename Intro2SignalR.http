@@ -1,0 +1,24 @@
+@Intro2SignalR_HostAddress = http://localhost:5126
+
+### Weather sample
+GET {{Intro2SignalR_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+### Auto-generated REST API — see Intro2SignalR.AutoApi.http for full CRUD examples.
+
+### Schema snapshot used for model generation
+GET {{Intro2SignalR_HostAddress}}/api/Schema
+Accept: application/json
+
+### Categories (list)
+GET {{Intro2SignalR_HostAddress}}/api/Categories
+Accept: application/json
+
+### Items (list)
+GET {{Intro2SignalR_HostAddress}}/api/Items
+Accept: application/json
+
+### Units (list)
+GET {{Intro2SignalR_HostAddress}}/api/Units
+Accept: application/json

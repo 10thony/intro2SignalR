@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/compose-spec/compose-spec/master/schema/compose-spec.json
+name: intro2signalr-infra
+
+services:
+  oracle-21c:
+    image: gvenzl/oracle-xe:21
+    container_name: intro2signalr-oracle-21c
+    environment:
+      ORACLE_PASSWORD: ${ORACLE_PASSWORD:-Intro2SignalR_Oracle1}
+    ports:
+      - "${ORACLE_PORT:-1521}:1521"
+    volumes:
+      - ./data/oracle-oradata:/opt/oracle/oradata
+    shm_size: 1073741824
+    restart: unless-stopped

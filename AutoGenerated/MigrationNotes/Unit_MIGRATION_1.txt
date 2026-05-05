@@ -1,0 +1,7 @@
+﻿Model: Unit
+Timestamp (UTC): 2026-05-04T01:02:10.9654491Z
+
+No schema signature change detected.
+
+--- New schema fingerprint ---
+NAME:VARCHAR2(255):N:N;UNIT_ID:NUMBER(*,*):N:I

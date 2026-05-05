@@ -1,0 +1,7 @@
+﻿Model: EquipmentLogType
+Timestamp (UTC): 2026-05-04T01:02:10.9157530Z
+
+No schema signature change detected.
+
+--- New schema fingerprint ---
+LOG_TYPE_ID:NUMBER(*,*):N:I;NAME:VARCHAR2(255):N:N

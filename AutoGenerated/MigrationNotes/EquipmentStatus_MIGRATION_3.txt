@@ -1,0 +1,7 @@
+﻿Model: EquipmentStatus
+Timestamp (UTC): 2026-05-04T01:58:26.5398496Z
+
+Initial generation (no previous fingerprint in file).
+
+--- New schema fingerprint ---
+NAME:VARCHAR2(255):N:N;STATUS_ID:NUMBER(*,*):N:I

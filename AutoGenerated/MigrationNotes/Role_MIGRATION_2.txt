@@ -1,0 +1,7 @@
+﻿Model: Role
+Timestamp (UTC): 2026-05-04T01:03:31.6245528Z
+
+Initial generation (no previous fingerprint in file).
+
+--- New schema fingerprint ---
+NAME:VARCHAR2(255):N:N;ROLE_ID:NUMBER(*,*):N:I

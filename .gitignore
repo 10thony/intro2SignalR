@@ -1,0 +1,13 @@
+bin/
+obj/
+.vs/
+
+# User-specific files
+*.user
+*.suo
+
+# Local settings/secrets
+appsettings.json
+appsettings.Development.json
+appsettings.Local.json
+

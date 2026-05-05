@@ -1,0 +1,7 @@
+﻿Model: Category
+Timestamp (UTC): 2026-05-04T01:58:26.4948594Z
+
+Initial generation (no previous fingerprint in file).
+
+--- New schema fingerprint ---
+CATEGORY_ID:NUMBER(*,*):N:I;NAME:VARCHAR2(255):N:N

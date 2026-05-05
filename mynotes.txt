@@ -1,0 +1,16 @@
+--- 5/5/26
+put on a study guide persona. 
+
+review the SignalR hub documentation, https://learn.microsoft.com/en-us/aspnet/core/signalr/hubs?view=aspnetcore-10.0 .
+
+then study my new @Hubs/ItemsHub.cs  i cant tell if im getting the idea of it wrong? should the functionality im declaring in the hub actually go in @Controllers/Generated/ItemsController.cs ? and then just the hub to update the clients? 
+
+for reference this is an inventory tracker software, there are multiple clients,
+
+one client will be our Stockers, that refil the inventory and update any other items they might need to on their routes.
+another client is our Cashiers, they sell items to customers or assign items/equipment to employees.
+another client is our managers. which is more of a dashboard client that needs to be updated as the status of items and inventory is updated live. 
+
+all clients will use this server as the way to communicate with the Org DB. which our dockerized Oracle DB in our infra subfolder is built to mimic it.
+
+---
